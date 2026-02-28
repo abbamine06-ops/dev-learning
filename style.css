@@ -1,0 +1,41 @@
+/* ===== Styles généraux ===== */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #FFDEE9, #B5FFFC); /* dégradé sympa */
+  color: #00d632;
+  margin: 10000;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: left;
+  min-height: 100vh;
+  text-align: right;
+}
+
+/* ===== Titres ===== */
+h1 {
+  color: #FF4500;
+  font-size: 3rem;
+  margin-top: 2rem;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+}
+
+h5 {
+  color: #0066CC;
+  margin-top: 3rem;
+  font-weight: normal;
+}
+
+/* ===== Paragraphes ===== */
+p {
+  font-size: 1.2rem;
+  margin: 1rem 2rem;
+  line-height: 1.5;
+  color: #222;
+}
+
+/* ===== Effets supplémentaires ===== */
+body:hover {
+  background: linear-gradient(135deg, #FFD6A5, #B5FFFC);
+  transition: background 0.5s ease;
+}
